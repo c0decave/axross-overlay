@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>c0decave@users.noreply.github.com</email>
+		<name>c0decave</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">c0decave/axross-android-buddy</remote-id>
+		<bugs-to>https://github.com/c0decave/axross-android-buddy/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
