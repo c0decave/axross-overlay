@@ -14,6 +14,7 @@ inherit() { :; }; die() { fail "die: $*"; }
 exeinto() { :; }; insinto() { :; }; dosym() { :; }; optfeature() { :; }; xdg_pkg_postinst() { :; }
 doexe() { need "$@"; }; doins() { need "$@"; }; dodoc() { need "$@"; }; domenu() { need "$@"; }
 newbin() { [ "$1" = - ] && cat >/dev/null || need "$1"; }
+newins() { [ "$1" = - ] && cat >/dev/null || need "$1"; }
 newicon() { [ "$1" = -s ] && shift 2; need "$1"; }
 # shellcheck disable=SC1090
 source "$EB"

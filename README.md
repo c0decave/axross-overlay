@@ -15,12 +15,13 @@ emerge -av app-misc/axross-bin            # or app-text/axross-markdown-bin, med
 |---|---|---|
 | app-misc/axross-bin | 0.15.189 | `axross-full-glibc2.36` (single file, glibc >= 2.36) |
 | app-text/axross-markdown-bin | 0.17.5 | `axross-markdown-0.17.5-linux-x86_64` |
-| media-sound/axross-amp-bin | 0.17.4 | `axross-amp-0.17.4-linux-x86_64.tar.gz` |
-| app-misc/axross-files-matrix-bin | 0.2.1 | `axross-files-matrix-0.2.1-linux-x86_64.tar.gz` |
-| dev-util/axross-android-buddy-bin | 0.2.2 | `axross-android-buddy-0.2.2-linux-x86_64.tar.gz` |
+| media-sound/axross-amp-bin | 0.17.5 (and 0.17.4) | `axross-amp-0.17.5-linux-x86_64.tar.gz` |
+| app-misc/axross-files-matrix-bin | 0.2.2 (and 0.2.1) | `axross-files-matrix-0.2.2-linux-x86_64.tar.gz` |
+| dev-util/axross-android-buddy-bin | 0.3.0 (and 0.2.2) | `axross-android-buddy-0.3.0-linux-x86_64.tar.gz` |
 
 The Manifest hashes were made from files checked against each release's Ed25519-signed `SHA256SUMS`. The programs'
-own update checks are off in the installed commands: Portage updates them.
+own update checks are off in the installed commands (from amp 0.17.5, files-matrix 0.2.2 and buddy 0.3.0 on through the
+marker `/etc/<program>/no-update-check`): Portage updates them. Each package keeps the previous version beside the current one.
 
 Checks: `tools/dry-install.sh <ebuild> <distdir>` (paths in the ebuilds, without Portage); on Gentoo
 `pkgcheck scan` and `ebuild <ebuild> manifest clean install`.
