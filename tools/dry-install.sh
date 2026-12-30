@@ -12,7 +12,7 @@ fail() { echo "dry-install: FAIL $P: $*" >&2; exit 1; }
 need() { for f in "$@"; do case "$f" in -*) ;; *) [ -e "$f" ] || fail "missing $f (in $PWD)";; esac; done; }
 inherit() { :; }; die() { fail "die: $*"; }
 exeinto() { :; }; insinto() { :; }; dosym() { :; }; optfeature() { :; }; xdg_pkg_postinst() { :; }
-doexe() { need "$@"; }; doins() { need "$@"; }; dodoc() { need "$@"; }; domenu() { need "$@"; }
+doexe() { need "$@"; }; doins() { need "$@"; }; doman() { need "$@"; }; optfeature() { :; }; dodoc() { need "$@"; }; domenu() { need "$@"; }
 newbin() { [ "$1" = - ] && cat >/dev/null || need "$1"; }
 newins() { [ "$1" = - ] && cat >/dev/null || need "$1"; }
 newicon() { [ "$1" = -s ] && shift 2; need "$1"; }
