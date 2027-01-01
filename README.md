@@ -15,7 +15,7 @@ emerge -av app-misc/axross-bin            # or app-text/axross-markdown-bin, med
 | Package | Version | Release file |
 |---|---|---|
 | app-misc/axross-bin | 0.15.191 | `axross-full-glibc2.36` (single file, glibc >= 2.36) |
-| app-text/axross-markdown-bin | 0.17.5 | `axross-markdown-0.17.5-linux-x86_64` |
+| app-text/axross-markdown-bin | 0.17.7 | `axross-markdown-0.17.7-linux-x86_64` |
 | media-sound/axross-amp-bin | 0.18.0 (and 0.17.5, 0.17.4) | `axross-amp-0.18.0-linux-x86_64.tar.gz` |
 | app-misc/axross-files-matrix-bin | 0.2.3 (and 0.2.2, 0.2.1) | `axross-files-matrix-0.2.3-linux-x86_64.tar.gz` |
 | dev-util/axross-android-buddy-bin | 0.3.0 (and 0.2.2) | `axross-android-buddy-0.3.0-linux-x86_64.tar.gz` |
